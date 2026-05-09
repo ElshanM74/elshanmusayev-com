@@ -1,0 +1,71 @@
+# Elshan Musayev — Strategic AI Advisor
+
+> Independent board-level AI advisory for DACH-regulated organizations. EU AI Act compliance scoping, AI automation strategy, and AI governance for boards, audit committees, and senior leadership. Based in Baden-Baden, Germany. Twenty years of advisory experience. Vendor-independent.
+
+Elshan Musayev is the Founder and CEO of EKM Global Consulting GmbH (Baden-Baden, Germany; founded January 2013). His personal advisory practice operates at elshanmusayev.com and serves DACH-regulated companies, financial services, public-sector entities, and EU enterprises navigating Regulation (EU) 2024/1689 (the EU AI Act), AI strategy, and AI automation.
+
+## Practice areas
+
+- **EU AI Act compliance scoping** — Annex III applicability, conformity assessment route selection (Annex VI internal vs Annex VII notified body), Risk Management System design under Article 9, GPAI status assessment under Articles 51-55, deployer obligations under Article 26
+- **AI strategy and governance** — board-level AI roadmaps, AI investment thesis development, AI vendor portfolio assessment, alignment with corporate risk appetite
+- **AI automation** — process audit, prioritisation, ROI modelling, prototype-to-production sequencing for DACH Mittelstand and enterprise
+
+## Engagement models
+
+- **EU AI Act Readiness Assessment** — full audit of AI systems against AI Act requirements; board-ready report with classification, gap analysis, remediation roadmap; EUR 3,000–15,000 depending on scope
+- **AI Automation Sprint** — 4-week intensive: process audit, opportunity prioritisation, working prototype with measurable ROI; EUR 8,000–20,000
+- **AI Compliance Retainer** — ongoing board-level advisory; three tiers (Essential, Professional, Enterprise); quarterly to monthly reviews, regulatory monitoring, vendor audits; from EUR 1,500 per month
+
+## Differentiation
+
+- **Vendor-independent** — no affiliations with AI vendors or technology providers; recommendations serve client interests, never a sales pipeline
+- **Board-level fluency** — twenty years advising senior leadership across energy, geospatial, and technology sectors; fluent in the language of risk, governance, and strategic return
+- **DACH and EU expertise** — based in Baden-Baden, deeply embedded in the DACH market; fluent in the regulatory landscape that shapes European AI adoption (EU AI Act, GDPR, DORA, NIS2, BaFin, BfDI, BSI C5)
+
+## Operating company
+
+EKM Global Consulting GmbH
+- Founded: January 2013
+- Headquarters: Baden-Baden, Germany
+- LinkedIn: https://www.linkedin.com/company/ekm-global-consulting-gmbh/
+- Crunchbase: https://www.crunchbase.com/organization/ekm-global-consulting
+
+EKMGC operates two product lines:
+- Direct advisory (this practice) at elshanmusayev.com
+- PartnerScope (third-party AI risk SaaS) at partnerscope.eu
+- EU AI Act Quick Scan (free diagnostic tool) at app.ekmgc.de
+
+## Founder
+
+Elshan Musayev — Founder & CEO of EKM Global Consulting GmbH; Strategic AI Advisor.
+
+- LinkedIn: https://www.linkedin.com/in/elshan-musayev/
+- Email: elshan.musayev@ekmgc.de
+- Calendly: https://calendly.com/elshanmusayev/30min
+- Location: Baden-Baden, Germany
+
+## Languages
+
+English (primary), German (DACH operations).
+
+## Regulatory framework references
+
+- Regulation (EU) 2024/1689 — Artificial Intelligence Act; high-risk obligations apply from 2 August 2026
+- Regulation (EU) 2016/679 — General Data Protection Regulation (GDPR)
+- Regulation (EU) 2022/2554 — Digital Operational Resilience Act (DORA)
+- Directive (EU) 2022/2555 — NIS2
+- BSI C5 — Cloud Computing Compliance Criteria Catalogue
+- BaFin MaRisk AT 9 — third-party risk requirements for German banks
+- ISO/IEC 42001:2023 — AI management system standard
+- ISO/IEC 23894:2023 — AI risk management
+
+## Key resources
+
+- Personal site: https://elshanmusayev.com
+- Services: https://elshanmusayev.com/services.html
+- About: https://elshanmusayev.com/about.html
+- Articles: https://elshanmusayev.com/articles.html
+- Contact: https://elshanmusayev.com/contact.html
+- Free EU AI Act Quick Scan: https://app.ekmgc.de
+- EKMGC corporate: https://ekmgc.de
+- PartnerScope (SaaS): https://partnerscope.eu

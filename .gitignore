@@ -1,0 +1,10 @@
+# Editor / OS / tooling
+.DS_Store
+.vscode/
+.idea/
+.claude/
+*.swp
+*.log
+
+# Dependencies (none — vanilla static site)
+node_modules/
