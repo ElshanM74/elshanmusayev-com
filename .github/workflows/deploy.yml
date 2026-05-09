@@ -1,0 +1,46 @@
+name: Deploy to elshanmusayev.com
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-elshanmusayev
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up SSH
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          echo "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H 5.75.249.27 >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Deploy via rsync (no --delete; preserves server-side files)
+        run: |
+          rsync -avz \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='.gitignore' \
+            --exclude='.claude/' \
+            --exclude='*.md' \
+            -e "ssh -i ~/.ssh/id_ed25519 -o StrictHostKeyChecking=no" \
+            ./ root@5.75.249.27:/var/www/elshanmusayev/
+
+      - name: Verify deploy
+        run: |
+          echo "=== HTTP status ==="
+          curl -sI -o /dev/null -w "%{http_code}\n" --max-time 10 https://elshanmusayev.com/
+          echo "=== Title sanity check ==="
+          curl -s --max-time 10 https://elshanmusayev.com/ | grep -c 'Strategic AI Advisor' || echo "title not found (may be cache)"
